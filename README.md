@@ -1,3 +1,6 @@
+> **此 fork 的优化已由作者采纳并发布为上游 v0.3.8。**
+> 建议直接使用上游：[Mahiru0427/dsh-vesna-theme](https://github.com/Mahiru0427/dsh-vesna-theme)
+> 本仓库 main 已同步上游 v0.3.8；原优化实现保留在分支 rchive/opt-0.3.6。
 # 薇斯纳主题（0.3.6）
 
 ## v0.3.6 更新
